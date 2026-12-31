@@ -4,6 +4,13 @@
 
 This four-page dashboard uses a dummy dataset created by Ujjal Saha. It is an educational analytics project, not actual pharmaceutical company performance, medical advice, or a validated commercial forecast.
 
+## Project files
+
+- [Download the original Power BI report](African%20Pharma%20upd.pbix) — opens in Power BI Desktop. The embedded dataset is synthetic.
+- [Verified KPI summary](assets/verified-kpi-summary.svg) — a separate infographic of observed values, not a dashboard screenshot.
+
+![African Pharma verified KPI summary](assets/verified-kpi-summary.svg)
+
 ## Business questions
 
 - How do revenue, volume and marketing spend move over time?
