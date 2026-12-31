@@ -7,6 +7,7 @@ This four-page dashboard uses a dummy dataset created by Ujjal Saha. It is an ed
 ## Project files
 
 - [Download the original Power BI report](African%20Pharma%20upd.pbix) — opens in Power BI Desktop. The embedded dataset is synthetic.
+- [Dashboard showcase PDF](African_Pharma_Dashboard_Showcase.pdf) — verified KPI cover plus four original Power BI report exports. Some custom KPI cards do not export; the map requires sign-in. Use the original PBIX for interactive views.
 - [Verified KPI summary](assets/verified-kpi-summary.svg) — a separate infographic of observed values, not a dashboard screenshot.
 
 ![African Pharma verified KPI summary](assets/verified-kpi-summary.svg)
